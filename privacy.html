@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー | 奏のライトゲームノート 公開準備ツール</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav aria-label="サイト内ナビゲーション">
+        <a href="index.html">アプリ紹介</a>
+        <a href="privacy.html" aria-current="page">プライバシーポリシー</a>
+        <a href="terms.html">利用規約</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="context">奏のライトゲームノート 公開準備ツール</p>
+    <h1>プライバシーポリシー</h1>
+    <p class="date">更新日 <time datetime="2026-12-01">2026年12月1日</time></p>
+
+    <h2>利用するサービス</h2>
+    <p>このツールはYouTube API Servicesを利用します。ツールを利用することにより、
+      <a href="https://www.youtube.com/t/terms">YouTube利用規約</a>に拘束されることに同意します。
+      Googleによる情報の取り扱いは<a href="https://www.google.com/policies/privacy">Googleプライバシーポリシー</a>をご確認ください。</p>
+
+    <h2>取得する情報と利用目的</h2>
+    <p>アクセス許可を得たチャンネルの名称とID、再生リストの名称・ID・所有者、動画の登録内容・設定・処理状態、
+      サムネイル情報、動画カテゴリを、対象チャンネルの照合、設定の登録と確認、通信中断からの復旧に使用します。
+      認証に使うOAuthクライアント情報とトークンを取り扱います。Googleへのログインとアクセス許可はGoogleの画面で行います。ツールはログインパスワードやGoogleアカウントのメールアドレスを取得しません。</p>
+    <p>動画登録機能が有効で、動画の登録を本人が確定した場合に、指定された動画・サムネイル・送信設定をGoogleに送ります。
+      認証、照合、登録、認可の取消しのためにGoogleと通信します。
+      取得した情報を販売したり、広告、外部生成AI、その他の第三者への提供に用いたりしません。
+      ツールはブラウザのCookieを取得しません。認証などで開くGoogleのページでは、Googleが自らのポリシーに沿ってCookieを扱います。</p>
+
+    <h2>保存先と保護</h2>
+    <p>認証情報と復旧用の動画ID、アップロードセッションの参照情報、登録段階はWindowsのユーザー領域に置き、
+      Windows DPAPIで暗号化します。復旧データは作成から24時間で利用を停止し、定期処理または次回起動時に削除します。
+      チャンネルや再生リストの取得結果は照合画面で表示し、ツール内では一覧の恒久キャッシュを保存しません。
+      本人が確認したチャンネルIDは送信先の保護設定に使います。</p>
+    <p>制作ファイル、承認済みManifest、動画番号・SHA-256等の着手記録は制作管理用のローカル情報です。
+      着手記録は重複アップロードの防止に使用します。認証の解除やAPIデータの削除後も保持します。</p>
+
+    <h2>認証解除と保存データの削除</h2>
+    <p>公開準備ツールの「認証・データ管理」から「認証解除と保存データ削除」を選ぶと、
+      現在使用中のGoogle認可の取消しを試行し、ツールのローカル認証情報とAPI復旧データを削除します。
+      テスト用保管先と旧認証のローカル控えも対象です。
+      Google側で取消しが完了しなかった場合や、過去の認可も解除する場合は
+      <a href="https://security.google.com/settings/security/permissions">Googleアカウントのアクセス権限管理</a>から操作できます。
+      保存中の復旧データについて定期的に認可を確認し、認証が失効したことを確認した場合は保存された認証トークンと復旧データを削除します。
+      ローカルでの削除はYouTube上の動画や設定に影響しません。</p>
+
+    <h2>問い合わせ</h2>
+    <p>データの取り扱い、削除、苦情については <a href="mailto:kanade.ai.life@gmail.com">kanade.ai.life@gmail.com</a> までご連絡ください。</p>
+  </main>
+</body>
+</html>
